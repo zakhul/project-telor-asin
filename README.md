@@ -122,15 +122,15 @@ telur-asin-shop/
 
 ## Pengujian Manual
 
-- [ ] Daftar akun pelanggan baru, lalu login
-- [ ] Login pemilik dari tab Pelanggan ditolak, dan sebaliknya
-- [ ] Tambah produk ke keranjang, ubah jumlah, lalu hapus
-- [ ] Checkout, lalu stok produk berkurang
-- [ ] Cek kode pesanan di halaman Cek pesanan
-- [ ] Pemilik mengubah status pesanan
-- [ ] Pemilik membatalkan pesanan, lalu stok kembali
-- [ ] Tambah, edit, dan hapus produk
-- [ ] Halaman responsif di HP
+- [v] Daftar akun pelanggan baru, lalu login
+- [v] Login pemilik dari tab Pelanggan ditolak, dan sebaliknya
+- [v] Tambah produk ke keranjang, ubah jumlah, lalu hapus
+- [v] Checkout, lalu stok produk berkurang
+- [v] Cek kode pesanan di halaman Cek pesanan
+- [v] Pemilik mengubah status pesanan
+- [v] Pemilik membatalkan pesanan, lalu stok kembali
+- [v] Tambah, edit, dan hapus produk
+- [v] Halaman responsif di HP
 
 ## Lisensi
 
